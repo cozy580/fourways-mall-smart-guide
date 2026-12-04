@@ -1,7 +1,7 @@
 window.mallData = {
   "project": "Fourways Mall Smart Guide",
   "source": "https://fourwaysmall.com/store-directory-all.php",
-  "lastChecked": "2026-12-02",
+  "lastChecked": "2026-12-04",
   "stores": [
     {
       "name": "Ariana",
@@ -580,12 +580,6 @@ window.mallData = {
       "url": "https://fourwaysmall.com/store/jam-clothing/67265"
     },
     {
-      "name": "Jeep",
-      "unit": "NG70",
-      "phone": "010 003 3536",
-      "url": "https://fourwaysmall.com/store/jeep/63236"
-    },
-    {
       "name": "Jet",
       "unit": "G096",
       "phone": "011 244 7980",
@@ -766,6 +760,12 @@ window.mallData = {
       "url": "https://fourwaysmall.com/store/the-fix/63626"
     },
     {
+      "name": "The North Face",
+      "unit": "",
+      "phone": "011 054 2097",
+      "url": "https://fourwaysmall.com/store/the-north-face/67488"
+    },
+    {
       "name": "Truworths",
       "unit": "NG119/F94",
       "phone": "087 757 0157",
@@ -878,12 +878,6 @@ window.mallData = {
       "unit": "L014",
       "phone": "010 593 7007",
       "url": "https://fourwaysmall.com/store/kfc/63341"
-    },
-    {
-      "name": "King Pie",
-      "unit": "G048A",
-      "phone": "",
-      "url": "https://fourwaysmall.com/store/king-pie/66661"
     },
     {
       "name": "Lollipops Sweet Station",
@@ -1378,6 +1372,18 @@ window.mallData = {
       "url": "https://fourwaysmall.com/store/carol-boyes/67051"
     },
     {
+      "name": "Continental Linen",
+      "unit": "",
+      "phone": "087 223 5361",
+      "url": "https://fourwaysmall.com/store/continental-linen/67486"
+    },
+    {
+      "name": "Sheraton Linen",
+      "unit": "",
+      "phone": "011 253 9170",
+      "url": "https://fourwaysmall.com/store/sheraton-linen/67487"
+    },
+    {
       "name": "Yuppiechef",
       "unit": "",
       "phone": "010 140 2994",
@@ -1568,12 +1574,6 @@ window.mallData = {
       "unit": "NG81B",
       "phone": "010 285 0093",
       "url": "https://fourwaysmall.com/store/the-watch-boutique/63293"
-    },
-    {
-      "name": "Valora",
-      "unit": "LK19",
-      "phone": "066 109 4959",
-      "url": "https://fourwaysmall.com/store/valora/66991"
     },
     {
       "name": "Babies R Us",
@@ -1866,7 +1866,7 @@ window.mallData = {
     {
       "name": "Rosie",
       "unit": "",
-      "phone": "",
+      "phone": "064 907 4644",
       "url": "https://fourwaysmall.com/store/rosie/67419"
     },
     {
