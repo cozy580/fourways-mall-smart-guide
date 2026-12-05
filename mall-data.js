@@ -1,7 +1,7 @@
 window.mallData = {
   "project": "Fourways Mall Smart Guide",
   "source": "https://fourwaysmall.com/store-directory-all.php",
-  "lastChecked": "2026-12-04",
+  "lastChecked": "2026-12-05",
   "stores": [
     {
       "name": "Ariana",
@@ -704,6 +704,12 @@ window.mallData = {
       "unit": "F67",
       "phone": "+27(0)10 300 6887",
       "url": "https://fourwaysmall.com/store/pringle/63264"
+    },
+    {
+      "name": "Queenspark",
+      "unit": "",
+      "phone": "010 085 5162",
+      "url": "https://fourwaysmall.com/store/queenspark/67489"
     },
     {
       "name": "Rage",
