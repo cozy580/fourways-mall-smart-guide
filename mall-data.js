@@ -1,7 +1,7 @@
 window.mallData = {
   "project": "Fourways Mall Smart Guide",
   "source": "https://fourwaysmall.com/store-directory-all.php",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-12",
   "stores": [
     {
       "name": "Ariana",
@@ -1706,6 +1706,12 @@ window.mallData = {
       "unit": "",
       "phone": "068 604 3820",
       "url": "https://fourwaysmall.com/store/stutts-man/67366"
+    },
+    {
+      "name": "Workshop17",
+      "unit": "",
+      "phone": "087 550 1771",
+      "url": "https://fourwaysmall.com/store/workshop17/67491"
     },
     {
       "name": "Clicks",
