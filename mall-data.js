@@ -1648,6 +1648,12 @@ window.mallData = {
       "url": "https://fourwaysmall.com/store/pick-n-pay-liquor/63152"
     },
     {
+      "name": "The Liquor Lane",
+      "unit": "",
+      "phone": "082 900 7999",
+      "url": "https://fourwaysmall.com/store/the-liquor-lane/67494"
+    },
+    {
       "name": "Cellini",
       "unit": "NG83",
       "phone": "079 461 4373",
