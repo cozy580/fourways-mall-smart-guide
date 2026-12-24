@@ -202,6 +202,12 @@ window.mallData = {
       "url": "https://fourwaysmall.com/store/exclusive-books/63029"
     },
     {
+      "name": "Van Schaik Bookstore",
+      "unit": "",
+      "phone": "087 284 5770/5771",
+      "url": "https://fourwaysmall.com/store/van-schaik-bookstore/67495"
+    },
+    {
       "name": "Ackermans Connect",
       "unit": "NG106/116",
       "phone": "011 465 0660",
