@@ -1,7 +1,7 @@
 window.mallData = {
   "project": "Fourways Mall Smart Guide",
   "source": "https://fourwaysmall.com/store-directory-all.php",
-  "lastChecked": "2026-12-30",
+  "lastChecked": "2026-12-31",
   "stores": [
     {
       "name": "Ariana",
